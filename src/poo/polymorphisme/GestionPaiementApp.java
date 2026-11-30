@@ -5,10 +5,10 @@ public class GestionPaiementApp {
         Paiement paiementCarte = new CarteCredit(500, 001, 1234567989);
         Paiement paiementPaypal = new Paypal(900, 002, "jon@snow.com");
 
-        Commande commande1 = new Commande(paiementCarte.getMontant(), paiementCarte);
+        Commande commande1 = new Commande(paiementCarte);
         commande1.traiterPaiement();
 
-        Commande commande2 = new Commande(paiementPaypal.getMontant(), paiementPaypal);
+        Commande commande2 = new Commande(paiementPaypal);
         commande2.traiterPaiement();
     }
 }
