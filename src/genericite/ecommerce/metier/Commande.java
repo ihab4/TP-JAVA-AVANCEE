@@ -19,8 +19,6 @@ public class Commande extends Entite{
 
     @Override
     public String toString() {
-        return "Commande{id="+ getId() + ", " +
-                "montant=" + montant +
-                '}';
+        return getId() + " - " + montant;
     }
 }

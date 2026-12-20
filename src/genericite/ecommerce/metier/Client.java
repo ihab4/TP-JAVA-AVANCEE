@@ -28,9 +28,6 @@ public class Client extends Entite{
 
     @Override
     public String toString() {
-        return "Client{id="+ getId() + ", " +
-                "nom='" + nom + '\'' +
-                ", email='" + email + '\'' +
-                '}';
+        return getId() + " - " + nom + " - " + email;
     }
 }
