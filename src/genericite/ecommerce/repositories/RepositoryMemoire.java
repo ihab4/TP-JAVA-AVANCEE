@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class RepositoryMemoire <T extends Entite> implements Repository <T> {
-    ArrayList<T> elements = new ArrayList<>();
+    List<T> elements = new ArrayList<>();
 
     @Override
     public void ajouter(T element){
@@ -34,6 +34,6 @@ public class RepositoryMemoire <T extends Entite> implements Repository <T> {
 
     @Override
     public List<T> getAllELements() {
-        return elements.stream().toList();
+        return elements;
     }
 }
