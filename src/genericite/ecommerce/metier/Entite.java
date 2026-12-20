@@ -17,11 +17,4 @@ public class Entite {
     public void setId(int id) {
         this.id = id;
     }
-
-    @Override
-    public String toString() {
-        return "Entite{" +
-                "id=" + id +
-                '}';
-    }
 }

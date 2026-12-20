@@ -29,7 +29,7 @@ public class Produit extends Entite{
 
     @Override
     public String toString() {
-        return "Produit{" +
+        return "Produit{id="+ getId() + ", " +
                 "nom='" + nom + '\'' +
                 ", prix=" + prix +
                 '}';
