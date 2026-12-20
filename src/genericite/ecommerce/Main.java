@@ -3,15 +3,16 @@ package genericite.ecommerce;
 import genericite.ecommerce.metier.Client;
 import genericite.ecommerce.metier.Commande;
 import genericite.ecommerce.metier.Produit;
+import genericite.ecommerce.repositories.Repository;
 import genericite.ecommerce.repositories.RepositoryMemoire;
 
-import java.rmi.server.RMIClientSocketFactory;
+import java.util.List;
 
 public class Main {
     public static void main(String[] args){
-        RepositoryMemoire<Produit> produits = new RepositoryMemoire<>();
-        RepositoryMemoire<Client> clients = new RepositoryMemoire<>();
-        RepositoryMemoire<Commande> commandes = new RepositoryMemoire<>();
+        Repository<Produit> produits = new RepositoryMemoire<>();
+        Repository<Client> clients = new RepositoryMemoire<>();
+        Repository<Commande> commandes = new RepositoryMemoire<>();
 
         Produit p1 = new Produit(1, "dell", 2000);
         Produit p2 = new Produit(2, "hp", 23000);
@@ -24,9 +25,10 @@ public class Main {
         produits.ajouter(p3);
         produits.ajouter(p4);
 
-        produits.supprimer(4);
+        //produits.supprimer(4);
 
-        //produits.getAllElements();
+        List<Produit> tousProduits = produits.getAllElements();
+        System.out.println(tousProduits);
 
         System.out.println(produits.rechercherParId(2));
 

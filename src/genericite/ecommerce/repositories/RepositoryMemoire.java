@@ -33,7 +33,7 @@ public class RepositoryMemoire <T extends Entite> implements Repository <T> {
     }
 
     @Override
-    public List<T> getAllELements() {
+    public List<T> getAllElements() {
         return elements;
     }
 }

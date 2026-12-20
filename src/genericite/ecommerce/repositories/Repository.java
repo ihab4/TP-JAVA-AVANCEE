@@ -8,5 +8,5 @@ public interface Repository <T>{
     void ajouter(T element);
     void supprimer(int id);
     T rechercherParId(int id);
-    List<T> getAllELements();
+    List<T> getAllElements();
 }
