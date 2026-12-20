@@ -25,7 +25,7 @@ public class Main {
         produits.ajouter(p3);
         produits.ajouter(p4);
 
-        //produits.supprimer(4);
+        produits.supprimer(4);
 
         List<Produit> tousProduits = produits.getAllElements();
         System.out.println(tousProduits);

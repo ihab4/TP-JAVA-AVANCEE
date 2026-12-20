@@ -15,11 +15,7 @@ public class RepositoryMemoire <T extends Entite> implements Repository <T> {
 
     @Override
     public void supprimer(int id){
-        for (T e:elements){
-            if(e.getId()==id){
-                elements.remove(e);
-            }
-        }
+        elements.removeIf(e -> e.getId() == id);
     }
 
     @Override
