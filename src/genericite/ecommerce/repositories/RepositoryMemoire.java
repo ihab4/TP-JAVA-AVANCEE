@@ -22,6 +22,7 @@ public class RepositoryMemoire <T extends Entite> implements Repository <T> {
     public T rechercherParId(int id){
         for (T e: elements){
             if(e.getId()==id){
+                System.out.print("Produit trouvé : ");
                 return e;
             }
         }

@@ -40,18 +40,14 @@ public class Main {
         commandes.ajouter(cmd1);
         commandes.ajouter(cmd2);
 
+        System.out.println("Liste des produits");
         AffichageUtils.afficherListe(produits.getAllElements());
+        System.out.println("Liste des clients");
         AffichageUtils.afficherListe(clients.getAllElements());
+        System.out.println("Liste des commandes");
         AffichageUtils.afficherListe(commandes.getAllElements());
 
-        /*
-        List<Produit> tousProduits = produits.getAllElements();
-        System.out.println(tousProduits);
-
-        System.out.println(produits.rechercherParId(2));
-
-         */
-
+        System.out.println((produits.rechercherParId(2)).getNom());
 
     }
 }
